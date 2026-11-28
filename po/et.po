@@ -7,7 +7,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: shears\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-10-18 23:42-0400\n"
+"POT-Creation-Date: 2026-11-28 09:54-0400\n"
 "PO-Revision-Date: 2026-10-18 16:27+0000\n"
 "Last-Translator: Priit Jõerüüt <jrtcdbrg@noreply.codeberg.org>\n"
 "Language-Team: Estonian <https://translate.codeberg.org/projects/shears/"
@@ -91,59 +91,68 @@ msgid "View and edit PDF metadata"
 msgstr "Vaata ja muuda PDF-faili metateavet"
 
 #: data/com.fvtronics.shears.metainfo.xml.in.in:61
-msgid "Improve reliability with damaged or malformed PDFs"
+msgid "Update GNOME runtime to version 51"
 msgstr ""
 
 #: data/com.fvtronics.shears.metainfo.xml.in.in:62
+#, fuzzy
+msgid "Update main package dependencies"
+msgstr "Kaasatud on sõltuvuste uuemad versioonid"
+
+#: data/com.fvtronics.shears.metainfo.xml.in.in:69
+msgid "Improve reliability with damaged or malformed PDFs"
+msgstr ""
+
+#: data/com.fvtronics.shears.metainfo.xml.in.in:70
 msgid "Updated Estonian translation, thanks to Priit Jõerüüt"
 msgstr ""
 
-#: data/com.fvtronics.shears.metainfo.xml.in.in:69
+#: data/com.fvtronics.shears.metainfo.xml.in.in:77
 msgid "Modified the homepage URL"
 msgstr "Kodulehe aadress muutus"
 
-#: data/com.fvtronics.shears.metainfo.xml.in.in:70
+#: data/com.fvtronics.shears.metainfo.xml.in.in:78
 msgid "Bump package dependencies"
 msgstr "Kaasatud on sõltuvuste uuemad versioonid"
 
-#: data/com.fvtronics.shears.metainfo.xml.in.in:77
+#: data/com.fvtronics.shears.metainfo.xml.in.in:85
 msgid "Add command line interface that use the PDF backend"
 msgstr "Lisandus käsurealiides, mis kasutab PDF-i taustateenust"
 
-#: data/com.fvtronics.shears.metainfo.xml.in.in:78
+#: data/com.fvtronics.shears.metainfo.xml.in.in:86
 msgid "Address security concern with PDF passwords in logs"
 msgstr ""
 "Vajalikud kohendused logidest leitavate PDF-i salasõnade turvalisuse "
 "tagamiseks"
 
 # Translated using Gnome's Dialect, might need a review
-#: data/com.fvtronics.shears.metainfo.xml.in.in:85
+#: data/com.fvtronics.shears.metainfo.xml.in.in:93
 msgid "Add undo actions when performing delete operations"
 msgstr "Kustutustoimingute tegemisel lisandus võimalus tegevuse tühistamiseks"
 
 # Translated using Gnome's Dialect, might need a review
-#: data/com.fvtronics.shears.metainfo.xml.in.in:86
+#: data/com.fvtronics.shears.metainfo.xml.in.in:94
 msgid "Add confirmation dialog for destructive operations"
 msgstr "Kustutustegevuste jaoks lisandus kinnitusvaade"
 
-#: data/com.fvtronics.shears.metainfo.xml.in.in:93
+#: data/com.fvtronics.shears.metainfo.xml.in.in:101
 msgid "Add missing translations for the password dialog"
 msgstr "Lisandusid salasõnavaate puuduvad tõlked"
 
-#: data/com.fvtronics.shears.metainfo.xml.in.in:94
+#: data/com.fvtronics.shears.metainfo.xml.in.in:102
 msgid "Update app's brand colors"
 msgstr "Rakenduse kaubamärgi värvide uuendus"
 
-#: data/com.fvtronics.shears.metainfo.xml.in.in:96
-#: data/com.fvtronics.shears.metainfo.xml.in.in:105
+#: data/com.fvtronics.shears.metainfo.xml.in.in:104
+#: data/com.fvtronics.shears.metainfo.xml.in.in:113
 msgid "Thanks to Priit Jõerüüt and gallegonovato for their contributions."
 msgstr "Aitäh Priit Jõerüüdile ja gallegonovatole nende panuse eest."
 
-#: data/com.fvtronics.shears.metainfo.xml.in.in:102
+#: data/com.fvtronics.shears.metainfo.xml.in.in:110
 msgid "Add Estonian translation"
 msgstr "Lisandus eestikeelne tõlge"
 
-#: data/com.fvtronics.shears.metainfo.xml.in.in:103
+#: data/com.fvtronics.shears.metainfo.xml.in.in:111
 msgid "Improve Spanish translation"
 msgstr "Täiendus hispaaniakeelne tõlge"
 

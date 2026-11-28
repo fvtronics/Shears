@@ -8,7 +8,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: shears\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-10-18 23:42-0400\n"
+"POT-Creation-Date: 2026-11-28 09:54-0400\n"
 "PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
 "Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
 "Language-Team: LANGUAGE <LL@li.org>\n"
@@ -86,55 +86,63 @@ msgid "View and edit PDF metadata"
 msgstr ""
 
 #: data/com.fvtronics.shears.metainfo.xml.in.in:61
-msgid "Improve reliability with damaged or malformed PDFs"
+msgid "Update GNOME runtime to version 51"
 msgstr ""
 
 #: data/com.fvtronics.shears.metainfo.xml.in.in:62
-msgid "Updated Estonian translation, thanks to Priit Jõerüüt"
+msgid "Update main package dependencies"
 msgstr ""
 
 #: data/com.fvtronics.shears.metainfo.xml.in.in:69
-msgid "Modified the homepage URL"
+msgid "Improve reliability with damaged or malformed PDFs"
 msgstr ""
 
 #: data/com.fvtronics.shears.metainfo.xml.in.in:70
-msgid "Bump package dependencies"
+msgid "Updated Estonian translation, thanks to Priit Jõerüüt"
 msgstr ""
 
 #: data/com.fvtronics.shears.metainfo.xml.in.in:77
-msgid "Add command line interface that use the PDF backend"
+msgid "Modified the homepage URL"
 msgstr ""
 
 #: data/com.fvtronics.shears.metainfo.xml.in.in:78
-msgid "Address security concern with PDF passwords in logs"
+msgid "Bump package dependencies"
 msgstr ""
 
 #: data/com.fvtronics.shears.metainfo.xml.in.in:85
-msgid "Add undo actions when performing delete operations"
+msgid "Add command line interface that use the PDF backend"
 msgstr ""
 
 #: data/com.fvtronics.shears.metainfo.xml.in.in:86
-msgid "Add confirmation dialog for destructive operations"
+msgid "Address security concern with PDF passwords in logs"
 msgstr ""
 
 #: data/com.fvtronics.shears.metainfo.xml.in.in:93
-msgid "Add missing translations for the password dialog"
+msgid "Add undo actions when performing delete operations"
 msgstr ""
 
 #: data/com.fvtronics.shears.metainfo.xml.in.in:94
-msgid "Update app's brand colors"
+msgid "Add confirmation dialog for destructive operations"
 msgstr ""
 
-#: data/com.fvtronics.shears.metainfo.xml.in.in:96
-#: data/com.fvtronics.shears.metainfo.xml.in.in:105
-msgid "Thanks to Priit Jõerüüt and gallegonovato for their contributions."
+#: data/com.fvtronics.shears.metainfo.xml.in.in:101
+msgid "Add missing translations for the password dialog"
 msgstr ""
 
 #: data/com.fvtronics.shears.metainfo.xml.in.in:102
+msgid "Update app's brand colors"
+msgstr ""
+
+#: data/com.fvtronics.shears.metainfo.xml.in.in:104
+#: data/com.fvtronics.shears.metainfo.xml.in.in:113
+msgid "Thanks to Priit Jõerüüt and gallegonovato for their contributions."
+msgstr ""
+
+#: data/com.fvtronics.shears.metainfo.xml.in.in:110
 msgid "Add Estonian translation"
 msgstr ""
 
-#: data/com.fvtronics.shears.metainfo.xml.in.in:103
+#: data/com.fvtronics.shears.metainfo.xml.in.in:111
 msgid "Improve Spanish translation"
 msgstr ""
 
