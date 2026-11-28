@@ -16,8 +16,10 @@ jobs:
           fetch-depth: 0
           persist-credentials: false
 
-      - name: Prepare Release Directory
-        run: mkdir -p dist/release
+      - name: Prepare Release Assets
+        run: |
+          mkdir -p dist/release
+          cp build-aux/com.fvtronics.shears.flatpakref dist/release/
 
       - name: Create Forgejo Release
         uses: https://data.forgejo.org/actions/forgejo-release@v2.12.1
