@@ -27,3 +27,21 @@ jobs:
           direction: upload
           release-dir: dist/release
           release-notes-file: CHANGELOG.md
+
+  update-flatpak-repo:
+    name: Update Flatpak Repository
+    needs: [release]
+    if: ${{ forgejo.server_url == 'https://git.fvtronics.com' }}
+    runs-on: linux-amd64
+
+    steps:
+      - name: Trigger flatpak-repo update
+        env:
+          DISPATCH_TOKEN: ${{ secrets.FLATPAK_REPO_DISPATCH_TOKEN }}
+        run: |
+          curl -fsSL -X POST \
+            "${{ forgejo.server_url }}/api/v1/repos/francisco/flatpak-repo/actions/workflows/update-repo.yml/dispatches" \
+            -H "Accept: application/json" \
+            -H "Authorization: token ${DISPATCH_TOKEN}" \
+            -H "Content-Type: application/json" \
+            -d "{\"ref\":\"main\",\"inputs\":{\"app\":\"shears\",\"tag\":\"${{ forgejo.ref_name }}\"}}"
